@@ -1,32 +1,32 @@
-<h1 align="center">Furkan Tayyip Arfat</h1>
- 
+<h1 align="center">Furkan Arfat</h1>
+
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=520&lines=Computer+Engineering+Student+%40+Gazi+University" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Computer+Engineering+Student+%40+Gazi+University" alt="Typing SVG" /></a>
 </p>
- 
+
 <p align="center">
   <a href="https://github.com/supidiman"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="mailto:furkanarfat25@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=supidiman&style=for-the-badge&color=0ea5e9&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
- 
+
 ---
- 
+
 ### About
- 
+
 I am a Computer Engineering undergraduate at Gazi University working at the intersection of **artificial intelligence and cybersecurity**. My work focuses on building AI systems that are secure by design: offline LLM agents for vulnerability and malware detection, AI-assisted web application defense, and privacy-preserving learning with federated architectures.
- 
+
 ### Focus Areas
- 
+
 - **LLM Security** — retrieval-augmented, fully offline agents for static code analysis and threat detection
 - **Privacy-Preserving AI** — federated learning and secure aggregation for training without sharing personal data
 - **Network Security** — performance and security evaluation of VPN protocols
 - **Secure Software Engineering** — layered architectures, OOP design and database-backed applications
- 
+
 ---
- 
+
 ### Tech Stack
- 
+
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
@@ -45,11 +45,11 @@ I am a Computer Engineering undergraduate at Gazi University working at the inte
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
 </p>
- 
+
 ---
- 
+
 ### Selected Projects
- 
+
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -84,36 +84,35 @@ I am a Computer Engineering undergraduate at Gazi University working at the inte
     </td>
   </tr>
 </table>
- 
+
 ---
- 
+
 ### Research
- 
+
 - 🧠 **Federated Learning & Privacy-Preserving AI** — graduation project on a system that learns from distributed data without sharing personal information *(in progress)*
 - 🌐 **Benchmarking VPN Protocols** — comparative evaluation of WireGuard, OpenVPN and IPsec/IKEv2 under emulated network conditions (Linux `tc netem`); IEEE-format paper *(in progress, co-author)*
- 
+
 ---
- 
+
 ### GitHub Stats
- 
+
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=supidiman&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=supidiman&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
- 
+
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=supidiman&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
- 
+
 ---
- 
+
 <details>
 <summary><b>🇹🇷 Türkçe Özet</b></summary>
 <br>
- 
+
 Gazi Üniversitesi Bilgisayar Mühendisliği öğrencisiyim. Yapay zekâ ve siber güvenliğin kesişiminde çalışıyorum: zararlı kod ve güvenlik açığı tespiti yapan çevrimdışı LLM ajanları, yapay zekâ destekli web uygulaması güvenliği ve kişisel veriyi paylaşmadan öğrenebilen federated learning sistemleri.
- 
+
 **Öne çıkan çalışmalar:** OfflineSentinel (çevrimdışı zararlı kod ve zero-day tespiti), TRONwall-Agent (yapay zekâ destekli WAF), Federated Learning bitirme projesi ve VPN protokollerinin karşılaştırmalı analizi üzerine IEEE formatında makale.
- 
+
 </details>
- 
